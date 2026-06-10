@@ -1,0 +1,11 @@
+title: Code Civique
+description: Application iOS pour préparer l'examen civique de naturalisation française.
+lang: fr-FR
+theme: minima
+markdown: kramdown
+permalink: /:title/
+exclude:
+  - README.md
+  - vendor
+url: "https://kokluch.github.io"
+baseurl: "/codecivique-site"
